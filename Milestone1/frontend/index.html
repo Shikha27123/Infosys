@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Emotion Music - Frontend</title>
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<header>
+		<h1>Emotion Music</h1>
+	</header>
+	<main>
+		<section class="camera">
+			<h2>Camera Preview</h2>
+			<video id="video" autoplay playsinline></video>
+			<button id="startBtn" aria-label="Start camera">Enable Camera</button>
+			<p id="cameraStatus" role="status" aria-live="polite"></p>
+		</section>
+		<section class="emotion">
+			<h2>Emotion</h2>
+			<div id="emotionDisplay">neutral</div>
+		</section>
+		<section class="player">
+			<h2>Now Playing</h2>
+			<img id="albumArt" src="https://via.placeholder.com/160" alt="Album cover placeholder"/>
+			<div id="trackInfo">Artist — Title</div>
+		</section>
+	</main>
+	<script src="script.js"></script>
+</body>
+</html>
